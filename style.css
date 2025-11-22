@@ -1,0 +1,134 @@
+body {
+    display: flex;
+    font-family: Arial, sans-serif;
+    font-size: 1.2rem;
+    flex-direction: row;
+}
+
+form {
+    min-width: 300px;
+    width: 30%;
+    margin-left: 5vh;
+    margin-right: 10%;
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    display: inline-block;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"] {
+    height: 1.4rem;
+    width: 90%;
+    padding: 7px;
+    margin: 5px 0 15px 0;
+    border: solid 2px black;
+    border-radius: 10px;
+}
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="password"]:focus{
+    background-color: #dfdfe6;
+    border-color: #1a1a1a;
+}
+
+form input[type="text"]::placeholder,
+form input[type="email"]::placeholder,
+form input[type="password"]::placeholder {
+    font-size: 1.2rem;
+    opacity: 1;
+    color: rgba(39, 43, 51, 0.3);
+    flex-grow: 1;
+}
+
+form label {
+    position: relative;
+}
+
+form button[type=submit] {
+    font-size: 1.3rem;
+    border: none;
+    border-radius: 10px;
+    width: 90%;
+    flex-grow: 0.8;
+    background-color: black;
+    color: white;
+    padding: 7px;
+}
+
+form button[type=submit]:hover {
+    background-color: #1a1a1a;
+}
+form button[type=submit]:focus {
+    background-color: #1a1a1a;
+}
+
+form button[type=submit]:active {
+    background-color: #333333;
+}
+
+.progress {
+    width: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.passwordContainer {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+label[for="showPasswordBtn"]{
+    cursor: pointer;
+}
+.show-password-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    right: 30px;
+    top: 10px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+.progress-bar-background{
+    fill: transparent;
+    stroke: #e0e0e0;
+    stroke-width: 10;
+}
+.progress-bar-progress {
+    fill: transparent;
+    stroke: #333333;
+    stroke-width: 10;
+    stroke-dasharray: 251.2;
+    stroke-dashoffset: 87.92;
+    transform: rotate(-90deg);
+    transform-origin: 50% 50%;
+}
+.progress-bar-text{
+    font-weight: bold;
+}
+.progress-bar{
+    width: 100%;
+}
+.todo-list{
+    padding: 15px;
+    border-radius: 25px;
+    background-color: #e0e1e1;
+}
+.goal-complete{
+    text-decoration: line-through;
+    text-decoration-thickness: 0.08em;
+    text-decoration-color: #898d91;
+    color: #868691;
+}
+.progress h2{
+    margin-top: 5px;
+    font-size: 1.5rem;
+}
